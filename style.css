@@ -1,0 +1,78 @@
+body {
+    color: DimGray;
+}
+
+.hero-section, .footer-section {
+    background-color: MidnightBlue;
+    color: White;
+}
+
+.download-section {
+    background-color: Gainsboro;
+    color: Black;
+}
+
+.btn-custom {
+    background-color: Tomato;
+    color: White;
+    border-radius: 2px;
+    border: none;
+}
+
+.btn-custom:hover {
+    background-color: Crimson;
+    color: White;
+}
+
+.text-danger {
+    color: Tomato;
+}
+
+.navbar-nav .nav-link {
+    color: White;
+    opacity: 0.8;
+}
+
+.navbar-nav .nav-link:hover {
+    opacity: 1;
+}
+
+.footer-section i {
+    font-size: 20px;
+    border: 1px solid White;
+    border-radius: 4px;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.2s;
+}
+
+.footer-section i:hover {
+    background-color: White;
+    color: MidnightBlue;
+}
+
+.bg-red-custom {
+    background-color: Tomato;
+    border-color: Tomato;
+    color: White;
+}
+
+.bg-red-custom:hover {
+    background-color: Crimson;
+    border-color: Crimson;
+    color: White;
+}
+
+.work-img {
+    height: 250px;
+    object-fit: cover;
+}
+
+.team-img {
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+}
